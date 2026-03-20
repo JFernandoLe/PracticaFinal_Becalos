@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Cursos</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="navbar">
+    <h1>🎓 MusicStore Academy</h1>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="tienda.html">Tienda</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
+<section class="cursos">
+    <h2>Aprende Música</h2>
+
+    <div class="grid">
+
+        <div class="card curso">
+            <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d">
+            <h3>Curso de Guitarra</h3>
+            <p>12 módulos • Nivel básico a avanzado</p>
+            <button onclick="verCurso('Guitarra')">Ver curso</button>
+        </div>
+
+        <div class="card curso">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4">
+            <h3>Curso de Canto</h3>
+            <p>Técnica vocal + afinación</p>
+            <button onclick="verCurso('Canto')">Ver curso</button>
+        </div>
+
+        <div class="card curso">
+            <img src="https://images.unsplash.com/photo-1507838153414-b4b713384a76">
+            <h3>Curso de Batería</h3>
+            <p>Ritmo y coordinación</p>
+            <button onclick="verCurso('Batería')">Ver curso</button>
+        </div>
+
+    </div>
+</section>
+
+<script src="js/app.js"></script>
+</body>
+</html>
